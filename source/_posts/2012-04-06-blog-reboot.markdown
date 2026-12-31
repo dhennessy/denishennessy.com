@@ -12,5 +12,5 @@ it might be interesting to have a place to post about non-software that are inte
 
 This kitten has absolutely nothing to do with the blog but I read somewhere that people
 are 43.5% more likely to bookmark a site with a cute picture.
-{% img http://placekitten.com/890/280 %}
+{% img https://placekitten.com/890/280 %}
 Image courtesy of [Place Kitten](http://placekitten.com)
